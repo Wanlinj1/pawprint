@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pawprint"
+version = "1.0.0"
+description = "A high-level asynchronous Python library for the DG-Lab Paw Print BLE button sensor."
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [
+  {name = "Wanlinj1", email = "immortalimperator1@gmail.com"}
+]
+keywords = ["bluetooth", "ble", "dglab", "paw-print", "iot", "bleak"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Framework :: AsyncIO",
+]
+dependencies = [
+    "bleak>=0.20.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Wanlinj1/pawprint"
